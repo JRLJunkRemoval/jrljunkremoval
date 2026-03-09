@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JRL Junk Removal</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#1e2a1f;
+    color:#f4f4f4;
+}
+
+header{
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)),
+    url("https://images.unsplash.com/photo-1501785888041-af3ef285b470");
+    background-size:cover;
+    background-position:center;
+    text-align:center;
+    padding:120px 20px;
+}
+
+header h1{
+    font-size:48px;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:22px;
+    color:#c8e6c9;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+h2{
+    border-bottom:2px solid #4caf50;
+    padding-bottom:10px;
+    margin-bottom:20px;
+}
+
+.about{
+    line-height:1.7;
+}
+
+.contact a{
+    display:block;
+    margin:10px 0;
+    color:#81c784;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.contact a:hover{
+    color:#a5d6a7;
+}
+
+.cta{
+    background:#2e3d2f;
+    text-align:center;
+    padding:40px 20px;
+    margin-top:40px;
+}
+
+.cta h3{
+    margin-bottom:15px;
+}
+
+.button{
+    background:#4caf50;
+    padding:12px 25px;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.button:hover{
+    background:#66bb6a;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#121a13;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>JRL Junk Removal</h1>
+<p>Local, Reliable, Done Right.</p>
+</header>
+
+<div class="container">
+
+<section class="about">
+<h2>About Us</h2>
+<p>
+JRL Junk Removal is a local service focused on helping people clear out unwanted
+items quickly and responsibly. Whether it's household clutter, garage cleanouts,
+yard waste, or general junk removal, we aim to provide a service that is
+<strong>reliable, affordable, and done right the first time</strong>.
+</p>
+
+<p>
+We believe in honest work, fair pricing, and leaving every space cleaner than we
+found it. If you need something removed, we're here to help.
+</p>
+</section>
+
+<section class="contact">
+<h2>Contact</h2>
+
+<a href="#">📞 Phone: Add your number</a>
+<a href="#">✉️ Email: Add your email</a>
+<a href="#">📘 Facebook</a>
+<a href="#">📸 Instagram</a>
+
+</section>
+
+</div>
+
+<div class="cta">
+<h3>Need Junk Gone?</h3>
+<p>Fast, friendly, and reliable removal services.</p>
+<a class="button" href="#">Request a Quote</a>
+</div>
+
+<footer>
+© 2026 JRL Junk Removal | Local, Reliable, Done Right.
+</footer>
+
+</body>
+</html>
